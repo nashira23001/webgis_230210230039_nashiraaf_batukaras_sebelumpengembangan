@@ -1,4 +1,4 @@
-Digitasi Batu Karas_230210230039_Nashira Alifa Fatta_Sebelum Pembaharuan
+Digitasi Batu Karas_230210230039_Nashira Alifa Fatta_Setelah Pembaharuan
 ========================================================================
 
 Created with QGIS2WebMap by NIKA.
@@ -19,7 +19,7 @@ WHAT IS IN THE FILE
 Everything. The map, its styling and all of its data are inside the file itself,
 which is why it works offline and why you can copy it anywhere.
 
-This map is 8.7 MB and contains 20 map features.
+This map is 8.8 MB and contains 20 map features.
 
 
 PRIVACY
